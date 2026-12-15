@@ -12,7 +12,7 @@ before accepting a render.
 
 ## Run
 
-`python3 main.py` writes the formula to `/output/entry.txt` (UTF-8, 995
+`python3 main.py` writes the formula to `/output/entry.txt` (UTF-8, 997
 characters, inside the 1–1000 character gate) and prints it. No network,
 no dependencies, deterministic output on every run.
 
